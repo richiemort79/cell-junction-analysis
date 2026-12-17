@@ -21,3 +21,7 @@ Thumbs.db
 *.swp
 .vscode/
 .idea/
+
+# Local data files (raw Tissue Analyser exports / annotations)
+*.xlsx
+*.xls
