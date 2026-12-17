@@ -1,0 +1,28 @@
+analysis:
+  burst_top_percent: 20
+  trajectory_before: 3
+  trajectory_after: 3
+calibration:
+  pixels_per_micron: 4.8177
+  minutes_per_frame: 5.0
+movie_metadata: {}
+neighbours:
+  max_shell: 6
+  include_ME_velocity: true
+  background_population: all_eligible_epithelial
+visualisation:
+  speed_bin_percent: 5
+
+# Focal-track filters apply ONLY to burst selection and burst-centred analyses.
+# General movement (F1-F3) and epithelial network connectivity remain unchanged.
+track_quality:
+  focal_track_filter: valid_intervals  # valid_intervals | minimum_frames | complete_or_border_explained
+  minimum_focal_track_frames: 8
+  preserve_network_connectivity: true
+
+# Apply only to E-E intervals with valid consecutive non-border observations.
+# A trigger excludes its own interval plus the immediately preceding/following
+# eligible intervals from the same track, even when their area change is smaller.
+movement_qc:
+  exclude_extreme_area_change: true
+  max_area_fold_change: 1.75

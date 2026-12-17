@@ -1,0 +1,23 @@
+# Raw data and generated results (kept out of version control)
+inputs/
+results/
+*/inputs/
+*/results/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Spreadsheet lock files
+~$*.xlsx
+.~lock.*#
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
