@@ -85,7 +85,7 @@ Column names are matched case-insensitively:
 | Column | Meaning |
 |--------|---------|
 | `Movie` | Movie ID, e.g. `M1` |
-| `Surface` | Must be `Apical` (the only surface analysed) |
+| `Surface` | `Apical` or `Basal`. The scripts use the `Apical` rows (see below) |
 | `Frame` | Frame number (matches `frame_nb`) |
 | `Local cell ID` | Matches `local_id_cells_2` in the cell table |
 | `Macrophage` | `TRUE`/`FALSE` or `1`/`0` (any other value, including `yes` or `1.0`, is read as **false**) |
@@ -211,7 +211,7 @@ The track-quality and area-QC filters apply **only** to burst selection and burs
 ## Known assumptions and limitations
 
 - **Movies:** CM12 requires `MovementAxis.csv` to contain exactly the movies `M1`, `M2` and `M3` (`read_cm11_axes`).
-- **Surface:** only the `Apical` surface is analysed. This is hard-coded.
+- **Surface:** the analysis was run on the apical surface, but the method applies equally to basal data. To analyse it, change `'Apical'` to `'Basal'` where it is passed in the scripts (`generate_cell_kinematics.py` lines 68, 70, 76; `generate_junction_analysis.py` lines 81, 82).
 - **Image size:** the 1-pixel junction-border test in CM12 assumes **1024 × 1024** images.
 - **Duplicated helpers:** `cell_canonical_geometry.py` (CM11) and `junction_canonical_geometry.py` (CM12) are intentionally separate. They differ in how a border junction is defined (cell border flag vs 1-pixel image-edge test) and in orientation handling. Keep them separate unless both analyses are rerun.
 - **Unused config keys:** `neighbours.include_ME_velocity` and `neighbours.background_population` in `CM12_Code/analysis_config.yaml` are not read by any script.
