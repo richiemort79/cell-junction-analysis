@@ -7,14 +7,14 @@ abstract: >
   deformation and neighbourhood behaviour around macrophages, using segmented
   and tracked time-lapse data exported from Tissue Analyser.
 authors:
-  - family-names: Mort
-    given-names: Richard L.
-    orcid: "https://orcid.org/0000-0002-3566-8217"
-    affiliation: "Division of Biomedical and Life Sciences, Lancaster University"
   - family-names: Headon
     given-names: Denis
     orcid: "https://orcid.org/0000-0002-0452-4480"
     affiliation: "The Roslin Institute, University of Edinburgh"
+  - family-names: Mort
+    given-names: Richard L.
+    orcid: "https://orcid.org/0000-0002-3566-8217"
+    affiliation: "Division of Biomedical and Life Sciences, Lancaster University"
 repository-code: "https://github.com/richiemort79/cell-junction-analysis"
 license: MIT
 version: "1.0.0"
